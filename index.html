@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Classificador de itens</h1>
+
+    <main class="container">
+
+        <div id="origem">
+            <img src="img/garrafapet.png" id="garrafapet" class="item" draggable="true" data-tipo="plastico">
+            <img src="img/metal.png" id="lata" class="item" draggable="true" data-tipo="metal">
+            <img src="img/jornal.png" id="jornal" class="item" draggable="true" data-tipo="papel">
+        </div>
+        <div class="lixeiras">
+            <img src="img/lixeiraplastico.png" id="plastico" class="lixeira" data-tipo="plastico">
+            <img src="img/lixeirapapel.png"  id="papel" class="lixeira" data-tipo="papel">
+            <img src="img/lixeirametal.png" id="metal" class="lixeira" data-tipo="metal">
+        </div>
+
+    </main>
+
+    <div id="feedback" class="feedback"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

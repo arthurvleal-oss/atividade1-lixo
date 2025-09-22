@@ -1,0 +1,50 @@
+h1,
+.feedback {
+    text-align: center;
+}
+
+.container,
+.lixeiras {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+#origem,
+.lixeira {
+    width: 150px;
+    min-height: 150px;
+    border: 2px dashed;
+    padding: 1rem;
+    border-radius: 15px ;
+}
+
+.item {
+    padding: .5rem;
+    margin-top: .5rem;
+    text-align: center;
+    border-radius: 15px;
+
+    width: 100px;
+}
+
+
+.feedback {
+    margin-top: 2rem;
+    padding: 1rem
+}
+
+.sucesso {
+    background: lightgreen;
+    color: darkgreen;
+}
+
+.falha {
+    background: lightpink;
+    color: darkred;
+}
+
+img{
+    width: 150px;
+    border-radius: 15px;
+}
